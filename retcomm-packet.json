@@ -1,0 +1,98 @@
+{
+  "format_version": 1,
+  "id": "time-crisis-project-titan-psx",
+  "name": "Time Crisis - Project Titan",
+  "kind": "recomp",
+  "platform": "psx",
+  "source_repo": "time-crisis-project-titan-recomp",
+  "rom_identity": {
+    "crc32": [
+      "952d38b1"
+    ],
+    "md5": [
+      "ace9be500fcb2f0831e7bb2d7b8e9f8c"
+    ],
+    "sha1": [
+      "c9498365bcc1e68681bd30f1187662fdbab56af3"
+    ],
+    "disc_serials": [
+      "SLUS-01336"
+    ],
+    "sizes": [
+      39760560
+    ],
+    "filenames": [
+      "Time Crisis - Project Titan (USA).cue",
+      "Time Crisis - Project Titan (USA) (Track 1).bin"
+    ],
+    "track_counts": [
+      22
+    ],
+    "disc_fps": [
+      "dee25fc483d965ce3c7f03978cd7d0c73dbb87f4a3592bc3cc4d63fa367e9c23"
+    ],
+    "require_cue": true
+  },
+  "rom_extensions": [
+    ".cue",
+    ".bin",
+    ".chd"
+  ],
+  "bios_identity": {
+    "required": true,
+    "name": "SCPH1001.BIN",
+    "profile": "SCPH1001",
+    "crc32": [
+      "37157331"
+    ],
+    "md5": [
+      "924e392ed05558ffdb115408c263dccf"
+    ],
+    "sha1": [
+      "10155d8d6e6e832d6ea66db9bc098321fb5e8ebf"
+    ],
+    "sha256": [
+      "71af94d1e47a68c11e8fdb9f8368040601514a42a5a399cda48c7d3bff1e99d3"
+    ],
+    "sizes": [
+      524288
+    ],
+    "filenames": [
+      "SCPH1001.BIN"
+    ]
+  },
+  "release": {
+    "github": "alexbeavs-ps1-ports/time-crisis-project-titan-recomp",
+    "allow_prerelease": false,
+    "asset_glob": {
+      "windows-x64": "time-crisis-project-titan-*-windows-x64.zip",
+      "linux-x64": "time-crisis-project-titan-*-linux-x64.zip",
+      "macos-arm64": "time-crisis-project-titan-*-macos-arm64.zip",
+      "macos-x64": "time-crisis-project-titan-*-macos-x64.zip"
+    }
+  },
+  "launch": {
+    "windows": "time_crisis_project_titan.exe",
+    "linux": "time_crisis_project_titan",
+    "macos": "time_crisis_project_titan"
+  },
+  "build": {
+    "source": {
+      "github": "alexbeavs-ps1-ports/time-crisis-project-titan-recomp",
+      "ref": ""
+    },
+    "toolchain": {
+      "id": "cmake-clang-v1",
+      "min_version": "1.0.14"
+    },
+    "generate": {
+      "engine": "psxrecomp",
+      "config": "game.toml"
+    },
+    "cmake": {
+      "build_dir": "build",
+      "target": "psx-runtime",
+      "config": "Release"
+    }
+  }
+}

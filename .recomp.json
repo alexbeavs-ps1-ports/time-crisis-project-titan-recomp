@@ -1,0 +1,13 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Time Crisis - Project Titan",
+  "system": "PS1",
+  "type": "recomp",
+  "toolchain": "psxrecomp",
+  "status": "exploring",
+  "project": "time-crisis-project-titan-recomp",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-01336"
+  }
+}
